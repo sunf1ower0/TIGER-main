@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs and outputs
+*.log
+logs/
+model/logs/
+
+# Training checkpoints (optional: keep model folder structure but ignore large files)
+model/ckpt/
+rqvae/ckpt/**/*.pth.bak
+rqvae/ckpt/**/*.pt.bak
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Data files (if you want to exclude raw data, uncomment below)
+# data/raw/
+# *.csv
+# *.json
+
+# Model weights (uncomment if you prefer not to version control large model files)
+*.pth
+*.pt
+*.ckpt
